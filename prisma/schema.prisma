@@ -1,0 +1,44 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Medicament {
+  id        Int      @id @default(autoincrement())
+  nom       String
+  dosage    String?
+  notes     String?
+  couleur   String   @default("#0E6F6B")
+  actif     Boolean  @default(true)
+  createdAt DateTime @default(now())
+  prises    Prise[]
+}
+
+// Une prise = un médicament à un repas donné, sur certains jours de la semaine
+model Prise {
+  id           Int          @id @default(autoincrement())
+  medicamentId Int
+  medicament   Medicament   @relation(fields: [medicamentId], references: [id], onDelete: Cascade)
+  repas        String // PETIT_DEJEUNER | DEJEUNER | DINER | COUCHER
+  moment       String       @default("PENDANT") // AVANT | PENDANT | APRES
+  quantite     String       @default("1")
+  jours        String       @default("1,2,3,4,5,6,7") // 1 = lundi ... 7 = dimanche
+  validations  Validation[]
+
+  @@unique([medicamentId, repas])
+}
+
+// Une validation = prise confirmée à une date (AAAA-MM-JJ)
+model Validation {
+  id        Int      @id @default(autoincrement())
+  priseId   Int
+  prise     Prise    @relation(fields: [priseId], references: [id], onDelete: Cascade)
+  date      String
+  createdAt DateTime @default(now())
+
+  @@unique([priseId, date])
+}
