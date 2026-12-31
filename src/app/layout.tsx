@@ -15,7 +15,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <header className="entete">
           <Link href="/" className="marque">
-            <span className="marque-logo"><Icone nom="pilule" taille={18} /></span>
+            <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/logo.svg`} alt="" width={34} height={34} />
             Mes médicaments
           </Link>
           <Navigation />
