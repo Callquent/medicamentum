@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { prisma } from "@/lib/prisma";
+import { prisma } from "@/lib/db";
 import { datesSemaine } from "@/lib/dates";
 
 export const dynamic = "force-dynamic";

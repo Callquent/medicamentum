@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { REPAS, MOMENTS, JOURS_COURTS } from "@/lib/constants";
 import { formatDate, lundiDe, ajouterJours, parseDate } from "@/lib/dates";
-import { Icone } from "@/components/Icones";
+import { Icone } from "@/components/ui/Icons";
 
 type PriseSemaine = {
   id: number;

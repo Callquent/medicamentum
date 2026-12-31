@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Navigation from "@/components/Navigation";
-import { Icone } from "@/components/Icones";
-import "./globals.css";
+import Navigation from "@/components/layout/Nav";
+import { Icone } from "@/components/ui/Icons";
+import "@/styles/globals.css";
 
 export const metadata: Metadata = {
   title: "Mes médicaments",

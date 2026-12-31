@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Icone } from "./Icones";
+import { Icone } from "@/components/ui/Icons";
 
 const LIENS = [
   { href: "/", label: "Planning", icone: "planning" },

@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { Icone } from "@/components/Icones";
+import { Icone } from "@/components/ui/Icons";
 import { REPAS, MOMENTS, JOURS_COURTS, COULEURS } from "@/lib/constants";
 
 type PriseDef = { repas: string; moment: string; quantite: string; jours: number[] };
