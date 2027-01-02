@@ -12,4 +12,4 @@ export const MOMENTS = [
 ] as const;
 
 export const JOURS_COURTS = ["Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim"];
-export const COULEURS = ["#0E6F6B", "#2F6FDE", "#8A4FD6", "#D9534F", "#E08A1E", "#4C9A2A", "#C2478B", "#5B6B7A"];
+export const COULEURS = ["#168078", "#2F6FDE", "#8A4FD6", "#D9534F", "#E08A1E", "#4C9A2A", "#C2478B", "#5B6B7A"];

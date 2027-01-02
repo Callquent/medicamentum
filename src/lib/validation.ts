@@ -39,7 +39,7 @@ export function lireMedicament(body: unknown): MedicamentInput | string {
     nom,
     dosage: texte(b.dosage, 60),
     notes: texte(b.notes, 500),
-    couleur: texte(b.couleur, 9) ?? "#0E6F6B",
+    couleur: texte(b.couleur, 9) ?? "#168078",
     prises,
   };
 }
